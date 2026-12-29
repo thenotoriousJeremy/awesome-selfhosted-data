@@ -1,0 +1,13 @@
+name: "Bindarr"
+website_url: "https://bindarr.dev/"
+source_code_url: "https://github.com/thenotoriousJeremy/bindarr"
+description: "Trading card collection manager for Pokémon, Magic: The Gathering, Disney Lorcana, Riftbound, Yu-Gi-Oh!, One Piece, Digimon, Flesh and Blood, Star Wars: Unlimited, the Gundam Card Game and Marvel Champion: camera scanning, prices, binders and decks."
+licenses:
+  - MIT
+platforms:
+  - Nodejs
+  - Docker
+tags:
+  - Inventory Management
+demo_url: "https://bindarr.dev/demo"
+icon_url: "https://dashboardicons.com/pb/api/files/community_gallery/t3oly5avj1fqv71/bindarr_aaanso25rr_0j0yr0jb1f.svg"
